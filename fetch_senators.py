@@ -40,7 +40,7 @@ def parse_list(html: str):
         name = html_mod.unescape(m.group(2)).strip()
         # drop honorifics that break "Last, First" parsing (e.g. "Carignan, P.C., Claude")
         name = re.sub(r",\s*P\.?C\.?(?=,|$)", "", name).strip()
-        aff = re.search(r'data-search="aff-([A-Za-z]*)-?"', row)
+        aff = re.search(r'data-search="aff-([^"]*?)-?"', row)
         prov = re.search(r'data-search="province-([A-Z]{2})"\s+data-order="([^"]+)"', row)
         if not prov:
             continue

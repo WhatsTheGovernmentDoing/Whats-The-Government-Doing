@@ -3,7 +3,7 @@
   "name": "Fridhandler, Daryl S.",
   "prov": "AB",
   "province": "Alberta",
-  "affiliation": "PSG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "daryl.fridhandler@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/fridhandler-daryl/"
  },
@@ -27,7 +27,7 @@
   "name": "Sorensen, Karen",
   "prov": "AB",
   "province": "Alberta",
-  "affiliation": "PSG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "karen.sorensen@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/sorensen-karen/"
  },
@@ -43,7 +43,7 @@
   "name": "Wells, Kristopher",
   "prov": "AB",
   "province": "Alberta",
-  "affiliation": "PSG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "kristopher.wells@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/wells-kristopher/"
  },
@@ -51,7 +51,7 @@
   "name": "Dhillon, Baltej S.",
   "prov": "BC",
   "province": "British Columbia",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "baltej.dhillon@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/dhillon-baltej-s/"
  },
@@ -75,7 +75,7 @@
   "name": "Wilson, Duncan",
   "prov": "BC",
   "province": "British Columbia",
-  "affiliation": "PSG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "duncan.wilson@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/wilson-duncan/"
  },
@@ -99,7 +99,7 @@
   "name": "Gagné, Raymonde",
   "prov": "MB",
   "province": "Manitoba",
-  "affiliation": "",
+  "affiliation": "Non-affiliated",
   "email": "raymonde.gagne@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/gagne-raymonde/"
  },
@@ -123,15 +123,15 @@
   "name": "Tucker, Geeta",
   "prov": "MB",
   "province": "Manitoba",
-  "affiliation": "",
-  "email": "geeta.tucker@sen.parl.gc.ca",
+  "affiliation": "Senate Centrist Coalition",
+  "email": "g.tucker@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/tucker-geeta/"
  },
  {
   "name": "Arnold, Dawn",
   "prov": "NB",
   "province": "New Brunswick",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "dawn.arnold@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/arnold-dawn/"
  },
@@ -139,7 +139,7 @@
   "name": "Boudreau, Victor",
   "prov": "NB",
   "province": "New Brunswick",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "victor.boudreau@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/boudreau-victor/"
  },
@@ -155,7 +155,7 @@
   "name": "Kingston, Joan",
   "prov": "NB",
   "province": "New Brunswick",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "joan.kingston@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/kingston-joan/"
  },
@@ -163,7 +163,7 @@
   "name": "McNair, John M.",
   "prov": "NB",
   "province": "New Brunswick",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "john.mcnair@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/mcnair-john-m/"
  },
@@ -171,7 +171,7 @@
   "name": "Ouellette, Rodney",
   "prov": "NB",
   "province": "New Brunswick",
-  "affiliation": "",
+  "affiliation": "Senate Centrist Coalition",
   "email": "rodney.ouellette@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/ouellette-rodney/"
  },
@@ -195,7 +195,7 @@
   "name": "Ringuette, Pierrette",
   "prov": "NB",
   "province": "New Brunswick",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "pierrette.ringuette@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/ringuette-pierrette/"
  },
@@ -227,7 +227,7 @@
   "name": "Ravalia, Mohamed-Iqbal",
   "prov": "NL",
   "province": "Newfoundland and Labrador",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "mohamed-iqbal.ravalia@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/ravalia-mohamed-iqbal/"
  },
@@ -243,7 +243,7 @@
   "name": "White, Judy A.",
   "prov": "NL",
   "province": "Newfoundland and Labrador",
-  "affiliation": "PSG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "judy.white@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/white-judy/"
  },
@@ -259,7 +259,7 @@
   "name": "Bernard, Wanda Thomas",
   "prov": "NS",
   "province": "Nova Scotia",
-  "affiliation": "PSG",
+  "affiliation": "ISG",
   "email": "wandathomas.bernard@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/bernard-wanda-thomas/"
  },
@@ -275,7 +275,7 @@
   "name": "Cuzner, Rodger",
   "prov": "NS",
   "province": "Nova Scotia",
-  "affiliation": "PSG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "rodger.cuzner@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/cuzner-rodger/"
  },
@@ -315,7 +315,7 @@
   "name": "Surette, Allister",
   "prov": "NS",
   "province": "Nova Scotia",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "allister.surette@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/surette-allister/"
  },
@@ -355,7 +355,7 @@
   "name": "Boehm, Peter M.",
   "prov": "ON",
   "province": "Ontario",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "peter.boehm@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/boehm-peter/"
  },
@@ -363,7 +363,7 @@
   "name": "Boyer, Yvonne",
   "prov": "ON",
   "province": "Ontario",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "yvonne.boyer@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/boyer-yvonne/"
  },
@@ -379,7 +379,7 @@
   "name": "Cardozo, Andrew",
   "prov": "ON",
   "province": "Ontario",
-  "affiliation": "PSG",
+  "affiliation": "ISG",
   "email": "andrew.cardozo@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/cardozo-andrew/"
  },
@@ -395,7 +395,7 @@
   "name": "Deacon, Marty",
   "prov": "ON",
   "province": "Ontario",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "marty.deacon@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/deacon-marty/"
  },
@@ -403,7 +403,7 @@
   "name": "Dean, Tony",
   "prov": "ON",
   "province": "Ontario",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "tony.dean@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/dean-tony/"
  },
@@ -411,7 +411,7 @@
   "name": "Harder, Peter",
   "prov": "ON",
   "province": "Ontario",
-  "affiliation": "PSG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "peter.harder@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/harder-peter-pc/"
  },
@@ -419,7 +419,7 @@
   "name": "Hay, Katherine",
   "prov": "ON",
   "province": "Ontario",
-  "affiliation": "PSG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "katherine.hay@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/hay-katherine/"
  },
@@ -427,7 +427,7 @@
   "name": "McBean, Marnie",
   "prov": "ON",
   "province": "Ontario",
-  "affiliation": "ISG",
+  "affiliation": "CSG",
   "email": "marnie.mcbean@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/mcbean-marnie/"
  },
@@ -435,7 +435,7 @@
   "name": "Mohamed, Farah",
   "prov": "ON",
   "province": "Ontario",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "farah.mohamed@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/mohamed-farah/"
  },
@@ -491,7 +491,7 @@
   "name": "Varone, Toni",
   "prov": "ON",
   "province": "Ontario",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "toni.varone@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/varone-toni/"
  },
@@ -499,7 +499,7 @@
   "name": "Yussuff, Hassan",
   "prov": "ON",
   "province": "Ontario",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "h.yussuff@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/yussuff-hassan/"
  },
@@ -515,7 +515,7 @@
   "name": "Francis, Brian",
   "prov": "PE",
   "province": "Prince Edward Island",
-  "affiliation": "PSG",
+  "affiliation": "Non-affiliated",
   "email": "brian.francis@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/francis-brian/"
  },
@@ -523,7 +523,7 @@
   "name": "MacAdam, Jane",
   "prov": "PE",
   "province": "Prince Edward Island",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "jane.macadam@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/macadam-jane/"
  },
@@ -539,7 +539,7 @@
   "name": "Audette, Michèle",
   "prov": "QC",
   "province": "Quebec",
-  "affiliation": "PSG",
+  "affiliation": "CSG",
   "email": "michele.audette@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/audette-michele/"
  },
@@ -547,7 +547,7 @@
   "name": "Brazeau, Patrick",
   "prov": "QC",
   "province": "Quebec",
-  "affiliation": "",
+  "affiliation": "Non-affiliated",
   "email": "patrick.brazeau@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/brazeau-patrick/"
  },
@@ -563,7 +563,7 @@
   "name": "Dalphond, Pierre J.",
   "prov": "QC",
   "province": "Quebec",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "pierrej.dalphond@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/dalphond-pierre/"
  },
@@ -571,7 +571,7 @@
   "name": "Forest, Éric",
   "prov": "QC",
   "province": "Quebec",
-  "affiliation": "ISG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "eric.forest@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/forest-eric/"
  },
@@ -587,7 +587,7 @@
   "name": "Gerba, Amina",
   "prov": "QC",
   "province": "Quebec",
-  "affiliation": "PSG",
+  "affiliation": "CSG",
   "email": "amina.gerba@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/gerba-amina/"
  },
@@ -603,7 +603,7 @@
   "name": "Henkel, Danièle",
   "prov": "QC",
   "province": "Quebec",
-  "affiliation": "PSG",
+  "affiliation": "ISG",
   "email": "daniele.henkel@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/henkel-daniele/"
  },
@@ -619,7 +619,7 @@
   "name": "Hébert, Martine",
   "prov": "QC",
   "province": "Quebec",
-  "affiliation": "ISG",
+  "affiliation": "CSG",
   "email": "martine.hebert@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/hebert-martine/"
  },
@@ -643,7 +643,7 @@
   "name": "Miville-Dechêne, Julie",
   "prov": "QC",
   "province": "Quebec",
-  "affiliation": "PSG",
+  "affiliation": "CSG",
   "email": "julie.miville-dechene@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/miville-dechene-julie/"
  },
@@ -659,7 +659,7 @@
   "name": "Oudar, Manuelle",
   "prov": "QC",
   "province": "Quebec",
-  "affiliation": "ISG",
+  "affiliation": "CSG",
   "email": "manuelle.oudar@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/oudar-manuelle/"
  },
@@ -675,7 +675,7 @@
   "name": "Pitfield, Thomas",
   "prov": "QC",
   "province": "Quebec",
-  "affiliation": "",
+  "affiliation": "Senate Centrist Coalition",
   "email": "thomas.pitfield@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/pitfield-thomas/"
  },
@@ -691,7 +691,7 @@
   "name": "Youance, Suze",
   "prov": "QC",
   "province": "Quebec",
-  "affiliation": "ISG",
+  "affiliation": "CSG",
   "email": "suze.youance@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/youance-suze/"
  },
@@ -715,7 +715,7 @@
   "name": "Klyne, Marty",
   "prov": "SK",
   "province": "Saskatchewan",
-  "affiliation": "PSG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "marty.klyne@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/klyne-marty/"
  },
@@ -723,7 +723,7 @@
   "name": "Muggli, Tracy",
   "prov": "SK",
   "province": "Saskatchewan",
-  "affiliation": "PSG",
+  "affiliation": "Senate Centrist Coalition",
   "email": "tracy.muggli@sen.parl.gc.ca",
   "url": "https://sencanada.ca/en/senators/muggli-tracy/"
  },

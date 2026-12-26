@@ -1,52 +1,6 @@
 window.SITE_DATA = {
- "generated": "2026-12-04",
+ "generated": "2026-12-26",
  "bills": [
-  {
-   "bill": "C-22",
-   "session": "45-1",
-   "register": "alarm",
-   "descriptor": "A faster police route to your identity online",
-   "topic_ref": "lawful access / subscriber information",
-   "status": "senate-3rd",
-   "status_label": "At third reading in the Senate",
-   "lead": "This bill gives police a new, faster way to make phone and internet companies reveal who is behind an IP address, phone number, or account.",
-   "points": [
-    {
-     "text": "It lowers the bar for unmasking Canadians online to the weakest standard in criminal law",
-     "cite": "s. 487.0142(2)",
-     "consequence": "To learn who is behind an IP address or account, police will need only reasonable grounds to suspect, not believe — for the exact information the Supreme Court held attracts a reasonable expectation of privacy in R v Spencer (2014) and R v Bykovets (2024). Committee did not touch it.",
-     "short": "Police can unmask an online account on mere \"reasonable grounds to suspect\""
-    },
-    {
-     "text": "In exigent circumstances, it allows that identity data to be obtained with no warrant at all",
-     "cite": "exigent-access provisions",
-     "consequence": "Urgency replaces the judge entirely.",
-     "short": "In urgent cases, that identity data can be obtained with no warrant at all"
-    },
-    {
-     "text": "It lets police and CSIS compel providers to confirm a subscriber before any judge is involved",
-     "cite": "s. 487.0195(2)",
-     "consequence": "Providers who volunteer information receive criminal and civil immunity. The judicial check here is not weakened; it is absent.",
-     "short": "Police and CSIS can make providers confirm a subscriber before any judge is involved"
-    },
-    {
-     "text": "It allows Cabinet to require up to a year of metadata retention, scoped entirely by later regulation",
-     "cite": "s. 5(2)(d)",
-     "consequence": "A power whose limits are set after Parliament votes is not a limited power — and it falls on people who have never been suspected of anything. Its scope must be explained and addressed before this passes.",
-     "short": "Cabinet can require up to a year of metadata retention, scoped by later regulation"
-    }
-   ],
-   "unclear": [],
-   "credit": "Committee review genuinely improved this bill — content and browsing data are carved out of the retention power (s. 5(4)), and a judge still signs production orders. The provisions above survived it anyway.",
-   "legisinfo": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
-   "graphics": [
-    "graphics/C-22/C22-1-name-vs-reality.png",
-    "graphics/C-22/C22-2-what-it-does.png",
-    "graphics/C-22/C22-3-means-for-you.png",
-    "graphics/C-22/C22-4-the-balance.png",
-    "graphics/C-22/C22-5-weigh-in.png"
-   ]
-  },
   {
    "bill": "C-29",
    "session": "45-1",
@@ -94,172 +48,13 @@ window.SITE_DATA = {
    ]
   },
   {
-   "bill": "C-31",
-   "session": "45-1",
-   "register": "alarm",
-   "descriptor": "A budget bill that lets Cabinet cancel Nunavut mining rights and authorize orders to private persons",
-   "topic_ref": "Nunavut mineral-rights cancellation and compelled defence stockpiling",
-   "status": "senate-committee",
-   "status_label": "At consideration in committee in the Senate",
-   "lead": "C-31 is a budget bill, but two of its divisions let the government cancel mining rights or order private action on its own judgment, and set the remedy itself.",
-   "points": [
-    {
-     "text": "Cabinet can cancel Nunavut mineral claims, leases and licences if it is of the opinion that this is in the national interest, with notice given only after the order",
-     "short": "Cabinet can cancel Nunavut mining rights on its opinion of the national interest, with notice only afterwards",
-     "cite": "Territorial Lands Act s. 12.1(1)–(2)"
-    },
-    {
-     "text": "The minister decides whether any compensation is paid, and the bill bars every other claim for compensation, damages, indemnity or other relief from the Crown",
-     "short": "The minister decides whether any compensation is paid, and every other claim for damages or relief is barred",
-     "cite": "Territorial Lands Act s. 12.1(3), (7)"
-    },
-    {
-     "text": "A regulation can let the minister order any person to do the government's stockpiling work, enforced by penalties up to $2 million or up to 12 months in jail",
-     "short": "A regulation can let a minister order anyone to do stockpiling work, with $2 million penalties or jail",
-     "cite": "Defence Production Act ss. 33(1)(b), 33.1(3), 45(2)"
-    }
-   ],
-   "unclear": [
-    {
-     "text": "what counts as the \"national interest\" or an \"emergency\" is never defined, and who can be ordered to act and the rules on compensation are left to Cabinet regulation",
-     "short": "\"National interest\" and \"emergency\" are undefined; who can be ordered and compensation rules are left to Cabinet",
-     "cite": "TLA s. 12.1(1), (9); DPA s. 33(1)(b)"
-    }
-   ],
-   "credit": "Orders must be published, the compensation decision has a deadline, and ten members can force a debate on the order-power rules, but none of this gives a hearing or an independent appeal.",
-   "legisinfo": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
-   "graphics": [
-    "graphics/C-31/C31-1-name-vs-reality.png",
-    "graphics/C-31/C31-2-what-it-does.png",
-    "graphics/C-31/C31-3-means-for-you.png",
-    "graphics/C-31/C31-4-the-pattern.png",
-    "graphics/C-31/C31-5-the-balance.png",
-    "graphics/C-31/C31-6-weigh-in.png",
-    "graphics/C-31/C31-7-key-terms.png"
-   ]
-  },
-  {
-   "bill": "C-39",
-   "session": "45-1",
-   "register": "alarm",
-   "descriptor": "Transport security clearances cancelled with no reason required",
-   "topic_ref": "transportation security clearances and trade-data sharing",
-   "status": "senate-2nd",
-   "status_label": "At second reading in the Senate",
-   "lead": "Inside a bill about pipelines, ports and permits, C-39 lets the Minister of Transport cancel any person's transportation security clearance, and with it their job, without anything in the Act requiring that they be told why or be able to challenge the decision.",
-   "points": [
-    {
-     "text": "It lets the Minister grant, suspend or cancel any individual's security clearance, and sets no notice, no reasons, no chance to respond and no appeal in the Act; the grounds and process are left entirely to regulations",
-     "cite": "ss. 54.1(1), 54.4(c)",
-     "consequence": "A decision that never has to give a reason cannot be meaningfully checked, by the person affected, by a court, or by Parliament. That is where error and abuse go unnoticed.",
-     "short": "The Minister can cancel anyone's clearance with no notice, reasons, response or appeal in the Act"
-    },
-    {
-     "text": "It lets Cabinet add new reasons for cancelling a clearance \"for any purpose specified by order of the Governor in Council\", by orders exempt from the Statutory Instruments Act",
-     "cite": "s. 54.1(2)–(3)",
-     "consequence": "The grounds for losing a clearance can widen without the publication and scrutiny that ordinary regulations get.",
-     "short": "Cabinet can add new grounds for cancelling a clearance, by orders exempt from normal scrutiny"
-    },
-    {
-     "text": "It lets CSIS, the RCMP, CBSA and Immigration collect from and disclose to one another to run the system, and lets the Minister share clearance information with foreign governments",
-     "cite": "ss. 54.2, 54.3",
-     "consequence": "The file behind an unexplained decision is built from intelligence, police, border and immigration records, and can travel beyond Canada.",
-     "short": "CSIS, the RCMP, CBSA and Immigration can pool records, and the Minister can share them abroad"
-    },
-    {
-     "text": "It lets import and export information that a person gave the government move between federal departments despite the confidentiality protections of the Income Tax Act and the Customs Act, and lets Cabinet add more laws to that override by order",
-     "cite": "Enabling Digital Trade Act s. 26",
-     "consequence": "Information given under one law's confidentiality promise can be reused elsewhere, with no purpose limit in the Act.",
-     "short": "Trade information given in confidence can move between departments despite tax and customs secrecy"
-    }
-   ],
-   "unclear": [
-    {
-     "text": "the limits on how clearance information may be used and disclosed are left to regulations not yet written",
-     "cite": "s. 54.4(g)",
-     "short": "Limits on using and disclosing clearance information are left to regulations not yet written"
-    }
-   ],
-   "credit": "The bill does draw some lines: the trade-data sharing reaches only officials already legally allowed to collect that information (s. 26(1)), and it does not invoke the notwithstanding clause. The clearance provisions above are not touched by either.",
-   "legisinfo": "https://www.parl.ca/legisinfo/en/bill/45-1/c-39",
-   "graphics": [
-    "graphics/C-39/C39-1-name-vs-reality.png",
-    "graphics/C-39/C39-2-what-it-does.png",
-    "graphics/C-39/C39-3-means-for-you.png",
-    "graphics/C-39/C39-4-the-pattern.png",
-    "graphics/C-39/C39-5-the-balance.png",
-    "graphics/C-39/C39-6-weigh-in.png"
-   ]
-  },
-  {
-   "bill": "C-40",
-   "session": "45-1",
-   "register": "alarm",
-   "descriptor": "A minister can be authorized to order any person to act, with the limits set by regulation",
-   "topic_ref": "compelled stockpiling orders and defence procurement powers",
-   "status": "house-report",
-   "status_label": "At report stage in the House of Commons",
-   "lead": "Inside a bill about defence procurement and investment, C-40 turns a 1951 law that let the government ask industry for reports and hire it to act into one under which a minister can be authorized, by regulation, to order any person to act.",
-   "points": [
-    {
-     "text": "It lets Cabinet make regulations authorizing the Minister, \"for the purposes of national defence or national security or if faced with an emergency, to require that any person do anything, under the control and direction of the Minister\" that the Minister may do under the stockpiling power: acquire, store, maintain, transport or dispose of whatever Cabinet designates",
-     "cite": "s. 33(1)(b), s. 15",
-     "consequence": "The old Act let the government authorize or contract with people to act for it. This one lets it compel them, with no declared emergency, no end date, no compensation and no vote in Parliament, the safeguards the Emergencies Act requires for comparable powers.",
-     "short": "By regulation, the Minister can be authorized to order any person to act, for defence, security or an emergency"
-    },
-    {
-     "text": "It backs those regulations with administrative penalties of up to $2,000,000 per violation, where the only review the Act guarantees is a request for review by the Minister, or alternatively with a summary offence carrying up to 12 months in jail",
-     "cite": "ss. 33.1(2)–(3), 45(2)",
-     "consequence": "The official who directs the compelled act is the only reviewer the statute promises for the penalty that enforces it.",
-     "short": "Penalties of up to $2 million are reviewed only by the Minister; the offence route carries up to a year in jail"
-    },
-    {
-     "text": "It widens what can be stockpiled from \"materials or substances\" held against shortages to \"anything\", including data, essential for national defence, \"national security, including economic security\", or the defence or security of an associated government or other state",
-     "cite": "ss. 2, 15(2)",
-     "consequence": "Economic security is an open-ended ground, so the reach of the order power grows with how broadly the government reads it.",
-     "short": "What can be stockpiled widens to \"anything\", including data, for \"economic security\""
-    },
-    {
-     "text": "It lets the Minister exclude any person from a government procurement on reasonable grounds to believe they pose a risk to national defence, national security or public safety, and states that the Minister is not required to give the reasons",
-     "cite": "s. 29(1)–(2)",
-     "consequence": "A decision that never has to be explained is very hard to challenge, even where judicial review remains available in principle.",
-     "short": "The Minister can bar anyone from a government procurement without giving reasons"
-    }
-   ],
-   "unclear": [
-    {
-     "text": "what counts as an \"emergency\", which persons can be compelled and what they can be required to do are left to regulations not yet written, as is whether any independent appeal from a penalty will exist",
-     "cite": "ss. 33(1)(b), 33.1(1)(a)",
-     "short": "What counts as an \"emergency\", who can be compelled and whether a penalty can be appealed are left to regulation"
-    }
-   ],
-   "asks": [
-    "Any power to compel a person to act should require a declared emergency, a time limit, a vote in Parliament and compensation for those compelled. These are the safeguards the Emergencies Act already requires.",
-    "\"Emergency\" and \"economic security\" should be defined in the Act itself, not left to regulation.",
-    "A penalty should be appealable to an independent tribunal or court, not reviewed only by the minister who imposed it.",
-    "When a person is excluded from a procurement, the minister should have to give them reasons.",
-    "A demand for personal information should require a judge's approval, and anything obtained should be used only for the purpose stated in the notice."
-   ],
-   "credit": "The bill does draw some lines: every regulation under this power must be published in the Canada Gazette within 30 days and ten members can force a debate on revoking it (s. 34), a person cannot be both fined and prosecuted for the same act (s. 33.1(4)), and the order power reaches only the Minister's stockpiling acts. Publication is not scrutiny, and none of these requires a declared emergency, a vote, an end date or compensation.",
-   "legisinfo": "https://www.parl.ca/legisinfo/en/bill/45-1/c-40",
-   "graphics": [
-    "graphics/C-40/C40-1-name-vs-reality.png",
-    "graphics/C-40/C40-2-what-it-does.png",
-    "graphics/C-40/C40-3-means-for-you.png",
-    "graphics/C-40/C40-4-the-pattern.png",
-    "graphics/C-40/C40-5-the-balance.png",
-    "graphics/C-40/C40-6-weigh-in.png",
-    "graphics/C-40/C40-7-key-terms.png"
-   ]
-  },
-  {
    "bill": "C-43",
    "session": "45-1",
    "register": "alarm",
    "descriptor": "A budget bill that sets up a government-wide channel for your personal information",
    "topic_ref": "government-wide sharing of personal information and SINs",
-   "status": "house-2nd",
-   "status_label": "At second reading in the House of Commons",
+   "status": "house-committee",
+   "status_label": "At consideration in committee in the House of Commons",
    "lead": "Inside a budget implementation bill, C-43 rewrites where the personal information you give federal programs can travel inside government, and who decides the limits.",
    "points": [
     {
@@ -298,65 +93,13 @@ window.SITE_DATA = {
    ]
   },
   {
-   "bill": "C-219",
-   "session": "45-1",
-   "register": "alarm",
-   "descriptor": "Frozen private property must, outside ongoing litigation, go to a forfeiture application within 24 months, with no conviction required",
-   "topic_ref": "mandatory forfeiture of sanctioned property and a lower sanctions trigger",
-   "status": "awaiting-ra",
-   "status_label": "Awaiting royal assent",
-   "lead": "Inside a bill about international sanctions, C-219 makes seeking forfeiture of frozen private property a required step, on a deadline, with no criminal conviction needed.",
-   "points": [
-    {
-     "text": "Within 24 months of seizing or restraining private property under a sanctions order, the Minister must apply for its forfeiture, unless legal proceedings are ongoing",
-     "cite": "Magnitsky Act s. 4.5(1), (3); SEMA s. 5.7(1), (3) (cls. 5, 12)",
-     "consequence": "Seeking forfeiture was a choice; now it is required.",
-     "short": "Frozen private property must go to a forfeiture application within 24 months, with no conviction required"
-    },
-    {
-     "text": "Forfeited private property must be disposed of within 30 days, the same period a third party has to claim an interest in it",
-     "cite": "ss. 4.5(2), 5.7(2); ss. 4.2(4), 5.4(4)",
-     "short": "Forfeited property must be disposed of within 30 days, the same window third parties have to claim it"
-    },
-    {
-     "text": "Cabinet can now freeze on its opinion that international peace, security or stability \"has been undermined or is likely to be undermined\", replacing the economic-sanctions law's \"grave breach\" test",
-     "cite": "SEMA s. 4(1.1)(b) (cl. 11(1.1)); Magnitsky Act s. 4(2)(f) (cl. 4(2))",
-     "consequence": "\"Stability\" is undefined, so Cabinet's reading sets where the forfeiture track starts.",
-     "short": "Cabinet can freeze property on its opinion that international stability is \"likely to be undermined\""
-    }
-   ],
-   "unclear": [
-    {
-     "text": "\"private property\" and \"legal proceedings\" are not defined, so the reach of the deadline and its exception is left open",
-     "cite": "Magnitsky Act s. 4.5; SEMA s. 5.7",
-     "short": "\"Private property\" and \"legal proceedings\" are undefined, leaving the deadline's reach open"
-    }
-   ],
-   "asks": [
-    "Keep forfeiture a decision the Minister must justify case by case, not a mandatory step triggered by the passage of 24 months.",
-    "Require the judge to be satisfied the owner is connected to the conduct behind the sanction, not just that they own or control the property.",
-    "Hold forfeited property until the third-party claim period has closed and filed claims are decided, rather than disposing of it within 30 days."
-   ],
-   "credit": "The bill does draw lines — a judge makes each forfeiture order after notice, the deadline does not apply while legal proceedings are ongoing, seizure orders are tabled — but none asks why the property was frozen.",
-   "legisinfo": "https://www.parl.ca/legisinfo/en/bill/45-1/c-219",
-   "graphics": [
-    "graphics/C-219/C219-1-name-vs-reality.png",
-    "graphics/C-219/C219-2-what-it-does.png",
-    "graphics/C-219/C219-3-means-for-you.png",
-    "graphics/C-219/C219-4-the-pattern.png",
-    "graphics/C-219/C219-5-the-balance.png",
-    "graphics/C-219/C219-6-weigh-in.png",
-    "graphics/C-219/C219-7-key-terms.png"
-   ]
-  },
-  {
    "bill": "S-7",
    "session": "45-1",
    "register": "alarm",
    "descriptor": "Marine-security information can be shared with any level of government, with no limits in the law",
    "topic_ref": "marine-security information sharing and unpublished border-law exemptions",
-   "status": "senate-committee",
-   "status_label": "At consideration in committee in the Senate",
+   "status": "house-1st",
+   "status_label": "Senate bill awaiting first reading in the House of Commons",
    "lead": "Inside a bill presented as cutting red tape, S-7 lets Cabinet decide later, by regulation, which federal, provincial and municipal agencies can be given the information Canada's marine security system collects, with no limit in the law on why or what.",
    "points": [
     {
@@ -543,6 +286,268 @@ window.SITE_DATA = {
     "graphics/C-8/C8-3-means-for-you.png",
     "graphics/C-8/C8-4-the-balance.png",
     "graphics/C-8/C8-5-weigh-in.png"
+   ]
+  },
+  {
+   "bill": "C-22",
+   "session": "45-1",
+   "register": "alarm",
+   "descriptor": "A faster police route to your identity online",
+   "topic_ref": "lawful access / subscriber information",
+   "status": "law",
+   "status_label": "Now law — royal assent December 16, 2026",
+   "lead": "This bill gives police a new, faster way to make phone and internet companies reveal who is behind an IP address, phone number, or account.",
+   "points": [
+    {
+     "text": "It lowers the bar for unmasking Canadians online to the weakest standard in criminal law",
+     "cite": "s. 487.0142(2)",
+     "consequence": "To learn who is behind an IP address or account, police will need only reasonable grounds to suspect, not believe — for the exact information the Supreme Court held attracts a reasonable expectation of privacy in R v Spencer (2014) and R v Bykovets (2024). Committee did not touch it.",
+     "short": "Police can unmask an online account on mere \"reasonable grounds to suspect\""
+    },
+    {
+     "text": "In exigent circumstances, it allows that identity data to be obtained with no warrant at all",
+     "cite": "exigent-access provisions",
+     "consequence": "Urgency replaces the judge entirely.",
+     "short": "In urgent cases, that identity data can be obtained with no warrant at all"
+    },
+    {
+     "text": "It lets police and CSIS compel providers to confirm a subscriber before any judge is involved",
+     "cite": "s. 487.0195(2)",
+     "consequence": "Providers who volunteer information receive criminal and civil immunity. The judicial check here is not weakened; it is absent.",
+     "short": "Police and CSIS can make providers confirm a subscriber before any judge is involved"
+    },
+    {
+     "text": "It allows Cabinet to require up to a year of metadata retention, scoped entirely by later regulation",
+     "cite": "s. 5(2)(d)",
+     "consequence": "A power whose limits are set after Parliament votes is not a limited power — and it falls on people who have never been suspected of anything. Its scope must be explained and addressed before this passes.",
+     "short": "Cabinet can require up to a year of metadata retention, scoped by later regulation"
+    }
+   ],
+   "unclear": [],
+   "credit": "Committee review genuinely improved this bill — content and browsing data are carved out of the retention power (s. 5(4)), and a judge still signs production orders. The provisions above survived it anyway.",
+   "legisinfo": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+   "law_date": "December 16, 2026",
+   "graphics": [
+    "graphics/C-22/C22-1-name-vs-reality.png",
+    "graphics/C-22/C22-2-what-it-does.png",
+    "graphics/C-22/C22-3-means-for-you.png",
+    "graphics/C-22/C22-4-the-balance.png",
+    "graphics/C-22/C22-5-weigh-in.png"
+   ]
+  },
+  {
+   "bill": "C-31",
+   "session": "45-1",
+   "register": "alarm",
+   "descriptor": "A budget bill that lets Cabinet cancel Nunavut mining rights and authorize orders to private persons",
+   "topic_ref": "Nunavut mineral-rights cancellation and compelled defence stockpiling",
+   "status": "law",
+   "status_label": "Now law — royal assent December 16, 2026",
+   "lead": "C-31 is a budget bill, but two of its divisions let the government cancel mining rights or order private action on its own judgment, and set the remedy itself.",
+   "points": [
+    {
+     "text": "Cabinet can cancel Nunavut mineral claims, leases and licences if it is of the opinion that this is in the national interest, with notice given only after the order",
+     "short": "Cabinet can cancel Nunavut mining rights on its opinion of the national interest, with notice only afterwards",
+     "cite": "Territorial Lands Act s. 12.1(1)–(2)"
+    },
+    {
+     "text": "The minister decides whether any compensation is paid, and the bill bars every other claim for compensation, damages, indemnity or other relief from the Crown",
+     "short": "The minister decides whether any compensation is paid, and every other claim for damages or relief is barred",
+     "cite": "Territorial Lands Act s. 12.1(3), (7)"
+    },
+    {
+     "text": "A regulation can let the minister order any person to do the government's stockpiling work, enforced by penalties up to $2 million or up to 12 months in jail",
+     "short": "A regulation can let a minister order anyone to do stockpiling work, with $2 million penalties or jail",
+     "cite": "Defence Production Act ss. 33(1)(b), 33.1(3), 45(2)"
+    }
+   ],
+   "unclear": [
+    {
+     "text": "what counts as the \"national interest\" or an \"emergency\" is never defined, and who can be ordered to act and the rules on compensation are left to Cabinet regulation",
+     "short": "\"National interest\" and \"emergency\" are undefined; who can be ordered and compensation rules are left to Cabinet",
+     "cite": "TLA s. 12.1(1), (9); DPA s. 33(1)(b)"
+    }
+   ],
+   "credit": "Orders must be published, the compensation decision has a deadline, and ten members can force a debate on the order-power rules, but none of this gives a hearing or an independent appeal.",
+   "legisinfo": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+   "law_date": "December 16, 2026",
+   "graphics": [
+    "graphics/C-31/C31-1-name-vs-reality.png",
+    "graphics/C-31/C31-2-what-it-does.png",
+    "graphics/C-31/C31-3-means-for-you.png",
+    "graphics/C-31/C31-4-the-pattern.png",
+    "graphics/C-31/C31-5-the-balance.png",
+    "graphics/C-31/C31-6-weigh-in.png",
+    "graphics/C-31/C31-7-key-terms.png"
+   ]
+  },
+  {
+   "bill": "C-39",
+   "session": "45-1",
+   "register": "alarm",
+   "descriptor": "Transport security clearances cancelled with no reason required",
+   "topic_ref": "transportation security clearances and trade-data sharing",
+   "status": "law",
+   "status_label": "Now law — royal assent December 16, 2026",
+   "lead": "Inside a bill about pipelines, ports and permits, C-39 lets the Minister of Transport cancel any person's transportation security clearance, and with it their job, without anything in the Act requiring that they be told why or be able to challenge the decision.",
+   "points": [
+    {
+     "text": "It lets the Minister grant, suspend or cancel any individual's security clearance, and sets no notice, no reasons, no chance to respond and no appeal in the Act; the grounds and process are left entirely to regulations",
+     "cite": "ss. 54.1(1), 54.4(c)",
+     "consequence": "A decision that never has to give a reason cannot be meaningfully checked, by the person affected, by a court, or by Parliament. That is where error and abuse go unnoticed.",
+     "short": "The Minister can cancel anyone's clearance with no notice, reasons, response or appeal in the Act"
+    },
+    {
+     "text": "It lets Cabinet add new reasons for cancelling a clearance \"for any purpose specified by order of the Governor in Council\", by orders exempt from the Statutory Instruments Act",
+     "cite": "s. 54.1(2)–(3)",
+     "consequence": "The grounds for losing a clearance can widen without the publication and scrutiny that ordinary regulations get.",
+     "short": "Cabinet can add new grounds for cancelling a clearance, by orders exempt from normal scrutiny"
+    },
+    {
+     "text": "It lets CSIS, the RCMP, CBSA and Immigration collect from and disclose to one another to run the system, and lets the Minister share clearance information with foreign governments",
+     "cite": "ss. 54.2, 54.3",
+     "consequence": "The file behind an unexplained decision is built from intelligence, police, border and immigration records, and can travel beyond Canada.",
+     "short": "CSIS, the RCMP, CBSA and Immigration can pool records, and the Minister can share them abroad"
+    },
+    {
+     "text": "It lets import and export information that a person gave the government move between federal departments despite the confidentiality protections of the Income Tax Act and the Customs Act, and lets Cabinet add more laws to that override by order",
+     "cite": "Enabling Digital Trade Act s. 26",
+     "consequence": "Information given under one law's confidentiality promise can be reused elsewhere, with no purpose limit in the Act.",
+     "short": "Trade information given in confidence can move between departments despite tax and customs secrecy"
+    }
+   ],
+   "unclear": [
+    {
+     "text": "the limits on how clearance information may be used and disclosed are left to regulations not yet written",
+     "cite": "s. 54.4(g)",
+     "short": "Limits on using and disclosing clearance information are left to regulations not yet written"
+    }
+   ],
+   "credit": "The bill does draw some lines: the trade-data sharing reaches only officials already legally allowed to collect that information (s. 26(1)), and it does not invoke the notwithstanding clause. The clearance provisions above are not touched by either.",
+   "legisinfo": "https://www.parl.ca/legisinfo/en/bill/45-1/c-39",
+   "law_date": "December 16, 2026",
+   "graphics": [
+    "graphics/C-39/C39-1-name-vs-reality.png",
+    "graphics/C-39/C39-2-what-it-does.png",
+    "graphics/C-39/C39-3-means-for-you.png",
+    "graphics/C-39/C39-4-the-pattern.png",
+    "graphics/C-39/C39-5-the-balance.png",
+    "graphics/C-39/C39-6-weigh-in.png"
+   ]
+  },
+  {
+   "bill": "C-40",
+   "session": "45-1",
+   "register": "alarm",
+   "descriptor": "A minister can be authorized to order any person to act, with the limits set by regulation",
+   "topic_ref": "compelled stockpiling orders and defence procurement powers",
+   "status": "law",
+   "status_label": "Now law — royal assent December 16, 2026",
+   "lead": "Inside a bill about defence procurement and investment, C-40 turns a 1951 law that let the government ask industry for reports and hire it to act into one under which a minister can be authorized, by regulation, to order any person to act.",
+   "points": [
+    {
+     "text": "It lets Cabinet make regulations authorizing the Minister, \"for the purposes of national defence or national security or if faced with an emergency, to require that any person do anything, under the control and direction of the Minister\" that the Minister may do under the stockpiling power: acquire, store, maintain, transport or dispose of whatever Cabinet designates",
+     "cite": "s. 33(1)(b), s. 15",
+     "consequence": "The old Act let the government authorize or contract with people to act for it. This one lets it compel them, with no declared emergency, no end date, no compensation and no vote in Parliament, the safeguards the Emergencies Act requires for comparable powers.",
+     "short": "By regulation, the Minister can be authorized to order any person to act, for defence, security or an emergency"
+    },
+    {
+     "text": "It backs those regulations with administrative penalties of up to $2,000,000 per violation, where the only review the Act guarantees is a request for review by the Minister, or alternatively with a summary offence carrying up to 12 months in jail",
+     "cite": "ss. 33.1(2)–(3), 45(2)",
+     "consequence": "The official who directs the compelled act is the only reviewer the statute promises for the penalty that enforces it.",
+     "short": "Penalties of up to $2 million are reviewed only by the Minister; the offence route carries up to a year in jail"
+    },
+    {
+     "text": "It widens what can be stockpiled from \"materials or substances\" held against shortages to \"anything\", including data, essential for national defence, \"national security, including economic security\", or the defence or security of an associated government or other state",
+     "cite": "ss. 2, 15(2)",
+     "consequence": "Economic security is an open-ended ground, so the reach of the order power grows with how broadly the government reads it.",
+     "short": "What can be stockpiled widens to \"anything\", including data, for \"economic security\""
+    },
+    {
+     "text": "It lets the Minister exclude any person from a government procurement on reasonable grounds to believe they pose a risk to national defence, national security or public safety, and states that the Minister is not required to give the reasons",
+     "cite": "s. 29(1)–(2)",
+     "consequence": "A decision that never has to be explained is very hard to challenge, even where judicial review remains available in principle.",
+     "short": "The Minister can bar anyone from a government procurement without giving reasons"
+    }
+   ],
+   "unclear": [
+    {
+     "text": "what counts as an \"emergency\", which persons can be compelled and what they can be required to do are left to regulations not yet written, as is whether any independent appeal from a penalty will exist",
+     "cite": "ss. 33(1)(b), 33.1(1)(a)",
+     "short": "What counts as an \"emergency\", who can be compelled and whether a penalty can be appealed are left to regulation"
+    }
+   ],
+   "asks": [
+    "Any power to compel a person to act should require a declared emergency, a time limit, a vote in Parliament and compensation for those compelled. These are the safeguards the Emergencies Act already requires.",
+    "\"Emergency\" and \"economic security\" should be defined in the Act itself, not left to regulation.",
+    "A penalty should be appealable to an independent tribunal or court, not reviewed only by the minister who imposed it.",
+    "When a person is excluded from a procurement, the minister should have to give them reasons.",
+    "A demand for personal information should require a judge's approval, and anything obtained should be used only for the purpose stated in the notice."
+   ],
+   "credit": "The bill does draw some lines: every regulation under this power must be published in the Canada Gazette within 30 days and ten members can force a debate on revoking it (s. 34), a person cannot be both fined and prosecuted for the same act (s. 33.1(4)), and the order power reaches only the Minister's stockpiling acts. Publication is not scrutiny, and none of these requires a declared emergency, a vote, an end date or compensation.",
+   "legisinfo": "https://www.parl.ca/legisinfo/en/bill/45-1/c-40",
+   "law_date": "December 16, 2026",
+   "graphics": [
+    "graphics/C-40/C40-1-name-vs-reality.png",
+    "graphics/C-40/C40-2-what-it-does.png",
+    "graphics/C-40/C40-3-means-for-you.png",
+    "graphics/C-40/C40-4-the-pattern.png",
+    "graphics/C-40/C40-5-the-balance.png",
+    "graphics/C-40/C40-6-weigh-in.png",
+    "graphics/C-40/C40-7-key-terms.png"
+   ]
+  },
+  {
+   "bill": "C-219",
+   "session": "45-1",
+   "register": "alarm",
+   "descriptor": "Frozen private property must, outside ongoing litigation, go to a forfeiture application within 24 months, with no conviction required",
+   "topic_ref": "mandatory forfeiture of sanctioned property and a lower sanctions trigger",
+   "status": "law",
+   "status_label": "Now law — royal assent December 16, 2026",
+   "lead": "Inside a bill about international sanctions, C-219 makes seeking forfeiture of frozen private property a required step, on a deadline, with no criminal conviction needed.",
+   "points": [
+    {
+     "text": "Within 24 months of seizing or restraining private property under a sanctions order, the Minister must apply for its forfeiture, unless legal proceedings are ongoing",
+     "cite": "Magnitsky Act s. 4.5(1), (3); SEMA s. 5.7(1), (3) (cls. 5, 12)",
+     "consequence": "Seeking forfeiture was a choice; now it is required.",
+     "short": "Frozen private property must go to a forfeiture application within 24 months, with no conviction required"
+    },
+    {
+     "text": "Forfeited private property must be disposed of within 30 days, the same period a third party has to claim an interest in it",
+     "cite": "ss. 4.5(2), 5.7(2); ss. 4.2(4), 5.4(4)",
+     "short": "Forfeited property must be disposed of within 30 days, the same window third parties have to claim it"
+    },
+    {
+     "text": "Cabinet can now freeze on its opinion that international peace, security or stability \"has been undermined or is likely to be undermined\", replacing the economic-sanctions law's \"grave breach\" test",
+     "cite": "SEMA s. 4(1.1)(b) (cl. 11(1.1)); Magnitsky Act s. 4(2)(f) (cl. 4(2))",
+     "consequence": "\"Stability\" is undefined, so Cabinet's reading sets where the forfeiture track starts.",
+     "short": "Cabinet can freeze property on its opinion that international stability is \"likely to be undermined\""
+    }
+   ],
+   "unclear": [
+    {
+     "text": "\"private property\" and \"legal proceedings\" are not defined, so the reach of the deadline and its exception is left open",
+     "cite": "Magnitsky Act s. 4.5; SEMA s. 5.7",
+     "short": "\"Private property\" and \"legal proceedings\" are undefined, leaving the deadline's reach open"
+    }
+   ],
+   "asks": [
+    "Keep forfeiture a decision the Minister must justify case by case, not a mandatory step triggered by the passage of 24 months.",
+    "Require the judge to be satisfied the owner is connected to the conduct behind the sanction, not just that they own or control the property.",
+    "Hold forfeited property until the third-party claim period has closed and filed claims are decided, rather than disposing of it within 30 days."
+   ],
+   "credit": "The bill does draw lines — a judge makes each forfeiture order after notice, the deadline does not apply while legal proceedings are ongoing, seizure orders are tabled — but none asks why the property was frozen.",
+   "legisinfo": "https://www.parl.ca/legisinfo/en/bill/45-1/c-219",
+   "law_date": "December 16, 2026",
+   "graphics": [
+    "graphics/C-219/C219-1-name-vs-reality.png",
+    "graphics/C-219/C219-2-what-it-does.png",
+    "graphics/C-219/C219-3-means-for-you.png",
+    "graphics/C-219/C219-4-the-pattern.png",
+    "graphics/C-219/C219-5-the-balance.png",
+    "graphics/C-219/C219-6-weigh-in.png",
+    "graphics/C-219/C219-7-key-terms.png"
    ]
   },
   {
@@ -1153,8 +1158,8 @@ window.SITE_DATA = {
    "register": "explain",
    "descriptor": "Health-record interoperability — with Cabinet holding the pen",
    "topic_ref": "health-record interoperability",
-   "status": "house-2nd",
-   "status_label": "At second reading in the House of Commons",
+   "status": "house-committee",
+   "status_label": "At consideration in committee in the House of Commons",
    "lead": "This bill forces the companies that sell health-record software to make their systems interoperable and bans \"data blocking,\" so health records can follow patients between providers. The rules that set its real reach are written later, by Cabinet.",
    "points": [
     {
@@ -1368,6 +1373,36 @@ window.SITE_DATA = {
    ]
   },
   {
+   "section": "Weekly Roundups",
+   "name": "Roundup December 4 26",
+   "images": [
+    "graphics/extras/roundup-December-4-26/roundup-december-4-26-1-cover.png",
+    "graphics/extras/roundup-December-4-26/roundup-december-4-26-2-list.png",
+    "graphics/extras/roundup-December-4-26/roundup-december-4-26-3-list.png",
+    "graphics/extras/roundup-December-4-26/roundup-december-4-26-4-closing.png"
+   ]
+  },
+  {
+   "section": "Weekly Roundups",
+   "name": "Roundup December 18 26",
+   "images": [
+    "graphics/extras/roundup-December-18-26/roundup-december-18-26-1-cover.png",
+    "graphics/extras/roundup-December-18-26/roundup-december-18-26-2-list.png",
+    "graphics/extras/roundup-December-18-26/roundup-december-18-26-3-list.png",
+    "graphics/extras/roundup-December-18-26/roundup-december-18-26-4-closing.png"
+   ]
+  },
+  {
+   "section": "Weekly Roundups",
+   "name": "Roundup December 11 26",
+   "images": [
+    "graphics/extras/roundup-December-11-26/roundup-december-11-26-1-cover.png",
+    "graphics/extras/roundup-December-11-26/roundup-december-11-26-2-list.png",
+    "graphics/extras/roundup-December-11-26/roundup-december-11-26-3-list.png",
+    "graphics/extras/roundup-December-11-26/roundup-december-11-26-4-closing.png"
+   ]
+  },
+  {
    "section": "Progress Updates",
    "name": "Progress October 9 26",
    "images": [
@@ -1433,6 +1468,41 @@ window.SITE_DATA = {
     "graphics/extras/progress-June-22-26/progress-june-22-26-4-list.png",
     "graphics/extras/progress-June-22-26/progress-june-22-26-5-list.png",
     "graphics/extras/progress-June-22-26/progress-june-22-26-6-closing.png"
+   ]
+  },
+  {
+   "section": "Progress Updates",
+   "name": "Progress December 4 26",
+   "images": [
+    "graphics/extras/progress-December-4-26/progress-december-4-26-1-cover.png",
+    "graphics/extras/progress-December-4-26/progress-december-4-26-2-list.png",
+    "graphics/extras/progress-December-4-26/progress-december-4-26-3-list.png",
+    "graphics/extras/progress-December-4-26/progress-december-4-26-4-closing.png"
+   ]
+  },
+  {
+   "section": "Progress Updates",
+   "name": "Progress December 18 26",
+   "images": [
+    "graphics/extras/progress-December-18-26/progress-december-18-26-1-cover.png",
+    "graphics/extras/progress-December-18-26/progress-december-18-26-2-list.png",
+    "graphics/extras/progress-December-18-26/progress-december-18-26-3-list.png",
+    "graphics/extras/progress-December-18-26/progress-december-18-26-4-list.png",
+    "graphics/extras/progress-December-18-26/progress-december-18-26-5-list.png",
+    "graphics/extras/progress-December-18-26/progress-december-18-26-6-list.png",
+    "graphics/extras/progress-December-18-26/progress-december-18-26-7-closing.png"
+   ]
+  },
+  {
+   "section": "Progress Updates",
+   "name": "Progress December 11 26",
+   "images": [
+    "graphics/extras/progress-December-11-26/progress-december-11-26-1-cover.png",
+    "graphics/extras/progress-December-11-26/progress-december-11-26-2-list.png",
+    "graphics/extras/progress-December-11-26/progress-december-11-26-3-list.png",
+    "graphics/extras/progress-December-11-26/progress-december-11-26-4-list.png",
+    "graphics/extras/progress-December-11-26/progress-december-11-26-5-list.png",
+    "graphics/extras/progress-December-11-26/progress-december-11-26-6-closing.png"
    ]
   },
   {
@@ -1514,7 +1584,7 @@ window.SITE_DATA = {
    "name": "Fridhandler, Daryl S.",
    "prov": "AB",
    "province": "Alberta",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "daryl.fridhandler@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/fridhandler-daryl/"
   },
@@ -1538,7 +1608,7 @@ window.SITE_DATA = {
    "name": "Sorensen, Karen",
    "prov": "AB",
    "province": "Alberta",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "karen.sorensen@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/sorensen-karen/"
   },
@@ -1554,7 +1624,7 @@ window.SITE_DATA = {
    "name": "Wells, Kristopher",
    "prov": "AB",
    "province": "Alberta",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "kristopher.wells@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/wells-kristopher/"
   },
@@ -1562,7 +1632,7 @@ window.SITE_DATA = {
    "name": "Dhillon, Baltej S.",
    "prov": "BC",
    "province": "British Columbia",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "baltej.dhillon@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/dhillon-baltej-s/"
   },
@@ -1586,7 +1656,7 @@ window.SITE_DATA = {
    "name": "Wilson, Duncan",
    "prov": "BC",
    "province": "British Columbia",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "duncan.wilson@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/wilson-duncan/"
   },
@@ -1610,7 +1680,7 @@ window.SITE_DATA = {
    "name": "Gagné, Raymonde",
    "prov": "MB",
    "province": "Manitoba",
-   "affiliation": "",
+   "affiliation": "Non-affiliated",
    "email": "raymonde.gagne@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/gagne-raymonde/"
   },
@@ -1634,15 +1704,15 @@ window.SITE_DATA = {
    "name": "Tucker, Geeta",
    "prov": "MB",
    "province": "Manitoba",
-   "affiliation": "",
-   "email": "geeta.tucker@sen.parl.gc.ca",
+   "affiliation": "Senate Centrist Coalition",
+   "email": "g.tucker@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/tucker-geeta/"
   },
   {
    "name": "Arnold, Dawn",
    "prov": "NB",
    "province": "New Brunswick",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "dawn.arnold@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/arnold-dawn/"
   },
@@ -1650,7 +1720,7 @@ window.SITE_DATA = {
    "name": "Boudreau, Victor",
    "prov": "NB",
    "province": "New Brunswick",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "victor.boudreau@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/boudreau-victor/"
   },
@@ -1666,7 +1736,7 @@ window.SITE_DATA = {
    "name": "Kingston, Joan",
    "prov": "NB",
    "province": "New Brunswick",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "joan.kingston@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/kingston-joan/"
   },
@@ -1674,7 +1744,7 @@ window.SITE_DATA = {
    "name": "McNair, John M.",
    "prov": "NB",
    "province": "New Brunswick",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "john.mcnair@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/mcnair-john-m/"
   },
@@ -1682,7 +1752,7 @@ window.SITE_DATA = {
    "name": "Ouellette, Rodney",
    "prov": "NB",
    "province": "New Brunswick",
-   "affiliation": "",
+   "affiliation": "Senate Centrist Coalition",
    "email": "rodney.ouellette@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/ouellette-rodney/"
   },
@@ -1706,7 +1776,7 @@ window.SITE_DATA = {
    "name": "Ringuette, Pierrette",
    "prov": "NB",
    "province": "New Brunswick",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "pierrette.ringuette@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/ringuette-pierrette/"
   },
@@ -1738,7 +1808,7 @@ window.SITE_DATA = {
    "name": "Ravalia, Mohamed-Iqbal",
    "prov": "NL",
    "province": "Newfoundland and Labrador",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "mohamed-iqbal.ravalia@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/ravalia-mohamed-iqbal/"
   },
@@ -1754,7 +1824,7 @@ window.SITE_DATA = {
    "name": "White, Judy A.",
    "prov": "NL",
    "province": "Newfoundland and Labrador",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "judy.white@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/white-judy/"
   },
@@ -1770,7 +1840,7 @@ window.SITE_DATA = {
    "name": "Bernard, Wanda Thomas",
    "prov": "NS",
    "province": "Nova Scotia",
-   "affiliation": "PSG",
+   "affiliation": "ISG",
    "email": "wandathomas.bernard@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/bernard-wanda-thomas/"
   },
@@ -1786,7 +1856,7 @@ window.SITE_DATA = {
    "name": "Cuzner, Rodger",
    "prov": "NS",
    "province": "Nova Scotia",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "rodger.cuzner@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/cuzner-rodger/"
   },
@@ -1826,7 +1896,7 @@ window.SITE_DATA = {
    "name": "Surette, Allister",
    "prov": "NS",
    "province": "Nova Scotia",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "allister.surette@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/surette-allister/"
   },
@@ -1866,7 +1936,7 @@ window.SITE_DATA = {
    "name": "Boehm, Peter M.",
    "prov": "ON",
    "province": "Ontario",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "peter.boehm@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/boehm-peter/"
   },
@@ -1874,7 +1944,7 @@ window.SITE_DATA = {
    "name": "Boyer, Yvonne",
    "prov": "ON",
    "province": "Ontario",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "yvonne.boyer@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/boyer-yvonne/"
   },
@@ -1890,7 +1960,7 @@ window.SITE_DATA = {
    "name": "Cardozo, Andrew",
    "prov": "ON",
    "province": "Ontario",
-   "affiliation": "PSG",
+   "affiliation": "ISG",
    "email": "andrew.cardozo@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/cardozo-andrew/"
   },
@@ -1906,7 +1976,7 @@ window.SITE_DATA = {
    "name": "Deacon, Marty",
    "prov": "ON",
    "province": "Ontario",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "marty.deacon@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/deacon-marty/"
   },
@@ -1914,7 +1984,7 @@ window.SITE_DATA = {
    "name": "Dean, Tony",
    "prov": "ON",
    "province": "Ontario",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "tony.dean@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/dean-tony/"
   },
@@ -1922,7 +1992,7 @@ window.SITE_DATA = {
    "name": "Harder, Peter",
    "prov": "ON",
    "province": "Ontario",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "peter.harder@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/harder-peter-pc/"
   },
@@ -1930,7 +2000,7 @@ window.SITE_DATA = {
    "name": "Hay, Katherine",
    "prov": "ON",
    "province": "Ontario",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "katherine.hay@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/hay-katherine/"
   },
@@ -1938,7 +2008,7 @@ window.SITE_DATA = {
    "name": "McBean, Marnie",
    "prov": "ON",
    "province": "Ontario",
-   "affiliation": "ISG",
+   "affiliation": "CSG",
    "email": "marnie.mcbean@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/mcbean-marnie/"
   },
@@ -1946,7 +2016,7 @@ window.SITE_DATA = {
    "name": "Mohamed, Farah",
    "prov": "ON",
    "province": "Ontario",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "farah.mohamed@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/mohamed-farah/"
   },
@@ -2002,7 +2072,7 @@ window.SITE_DATA = {
    "name": "Varone, Toni",
    "prov": "ON",
    "province": "Ontario",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "toni.varone@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/varone-toni/"
   },
@@ -2010,7 +2080,7 @@ window.SITE_DATA = {
    "name": "Yussuff, Hassan",
    "prov": "ON",
    "province": "Ontario",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "h.yussuff@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/yussuff-hassan/"
   },
@@ -2026,7 +2096,7 @@ window.SITE_DATA = {
    "name": "Francis, Brian",
    "prov": "PE",
    "province": "Prince Edward Island",
-   "affiliation": "PSG",
+   "affiliation": "Non-affiliated",
    "email": "brian.francis@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/francis-brian/"
   },
@@ -2034,7 +2104,7 @@ window.SITE_DATA = {
    "name": "MacAdam, Jane",
    "prov": "PE",
    "province": "Prince Edward Island",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "jane.macadam@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/macadam-jane/"
   },
@@ -2050,7 +2120,7 @@ window.SITE_DATA = {
    "name": "Audette, Michèle",
    "prov": "QC",
    "province": "Quebec",
-   "affiliation": "PSG",
+   "affiliation": "CSG",
    "email": "michele.audette@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/audette-michele/"
   },
@@ -2058,7 +2128,7 @@ window.SITE_DATA = {
    "name": "Brazeau, Patrick",
    "prov": "QC",
    "province": "Quebec",
-   "affiliation": "",
+   "affiliation": "Non-affiliated",
    "email": "patrick.brazeau@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/brazeau-patrick/"
   },
@@ -2074,7 +2144,7 @@ window.SITE_DATA = {
    "name": "Dalphond, Pierre J.",
    "prov": "QC",
    "province": "Quebec",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "pierrej.dalphond@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/dalphond-pierre/"
   },
@@ -2082,7 +2152,7 @@ window.SITE_DATA = {
    "name": "Forest, Éric",
    "prov": "QC",
    "province": "Quebec",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "eric.forest@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/forest-eric/"
   },
@@ -2098,7 +2168,7 @@ window.SITE_DATA = {
    "name": "Gerba, Amina",
    "prov": "QC",
    "province": "Quebec",
-   "affiliation": "PSG",
+   "affiliation": "CSG",
    "email": "amina.gerba@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/gerba-amina/"
   },
@@ -2114,7 +2184,7 @@ window.SITE_DATA = {
    "name": "Henkel, Danièle",
    "prov": "QC",
    "province": "Quebec",
-   "affiliation": "PSG",
+   "affiliation": "ISG",
    "email": "daniele.henkel@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/henkel-daniele/"
   },
@@ -2130,7 +2200,7 @@ window.SITE_DATA = {
    "name": "Hébert, Martine",
    "prov": "QC",
    "province": "Quebec",
-   "affiliation": "ISG",
+   "affiliation": "CSG",
    "email": "martine.hebert@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/hebert-martine/"
   },
@@ -2154,7 +2224,7 @@ window.SITE_DATA = {
    "name": "Miville-Dechêne, Julie",
    "prov": "QC",
    "province": "Quebec",
-   "affiliation": "PSG",
+   "affiliation": "CSG",
    "email": "julie.miville-dechene@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/miville-dechene-julie/"
   },
@@ -2170,7 +2240,7 @@ window.SITE_DATA = {
    "name": "Oudar, Manuelle",
    "prov": "QC",
    "province": "Quebec",
-   "affiliation": "ISG",
+   "affiliation": "CSG",
    "email": "manuelle.oudar@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/oudar-manuelle/"
   },
@@ -2186,7 +2256,7 @@ window.SITE_DATA = {
    "name": "Pitfield, Thomas",
    "prov": "QC",
    "province": "Quebec",
-   "affiliation": "",
+   "affiliation": "Senate Centrist Coalition",
    "email": "thomas.pitfield@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/pitfield-thomas/"
   },
@@ -2202,7 +2272,7 @@ window.SITE_DATA = {
    "name": "Youance, Suze",
    "prov": "QC",
    "province": "Quebec",
-   "affiliation": "ISG",
+   "affiliation": "CSG",
    "email": "suze.youance@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/youance-suze/"
   },
@@ -2226,7 +2296,7 @@ window.SITE_DATA = {
    "name": "Klyne, Marty",
    "prov": "SK",
    "province": "Saskatchewan",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "marty.klyne@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/klyne-marty/"
   },
@@ -2234,7 +2304,7 @@ window.SITE_DATA = {
    "name": "Muggli, Tracy",
    "prov": "SK",
    "province": "Saskatchewan",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "email": "tracy.muggli@sen.parl.gc.ca",
    "url": "https://sencanada.ca/en/senators/muggli-tracy/"
   },
